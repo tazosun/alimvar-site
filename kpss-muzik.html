@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>KPSS Cep · Ders müziği</title>
+<style>html,body{margin:0;height:100%;background:#000}iframe{border:0;width:100%;height:100%;display:block}</style>
+</head>
+<body>
+<!-- KPSS Cep iOS uygulaması YouTube oynatıcısını bu sayfa üzerinden açar (WKWebView'de YouTube "Hata 153" vermesin diye).
+     Oynatıcı: Cozy Corner Café Jazz (UC89KqilK5nsv4LEVrTDX7fQ). ?m=canli (varsayılan) ya da ?m=video -->
+<iframe id="p" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Cozy Corner Café Jazz"></iframe>
+<script>
+  var K = 'UC89KqilK5nsv4LEVrTDX7fQ';
+  var o = 'playsinline=1&rel=0&modestbranding=1&enablejsapi=1&origin=' + encodeURIComponent(location.origin);
+  var m = new URLSearchParams(location.search).get('m');
+  var p = document.getElementById('p');
+  p.src = m === 'video'
+    ? 'https://www.youtube.com/embed/videoseries?list=UU' + K.slice(2) + '&' + o
+    : 'https://www.youtube.com/embed/live_stream?channel=' + K + '&' + o;
+  // Uygulamadan gelen duraklat/oynat komutlarını (reklam açılınca) oynatıcıya ilet
+  addEventListener('message', function (e) {
+    if (e.source === window.parent && typeof e.data === 'string' && e.data.indexOf('"event":"command"') > 0) {
+      p.contentWindow.postMessage(e.data, 'https://www.youtube.com');
+    }
+  });
+</script>
+</body>
+</html>
