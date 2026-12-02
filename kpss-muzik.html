@@ -18,7 +18,7 @@
   var p = document.getElementById('p');
   p.src = m === 'video'
     ? 'https://www.youtube.com/embed/videoseries?list=UU' + K.slice(2) + '&' + o
-    : 'https://www.youtube.com/embed/live_stream?channel=' + K + '&' + o;
+    : 'https://www.youtube.com/embed/videoseries?list=UULV' + K.slice(2) + '&' + o; // canlı yayınlar listesi; eski live_stream?channel= biçimi "Bu video kullanılamıyor" veriyor (2.12.2026)
   // Uygulamadan gelen duraklat/oynat komutlarını (reklam açılınca) oynatıcıya ilet
   addEventListener('message', function (e) {
     if (e.source === window.parent && typeof e.data === 'string' && e.data.indexOf('"event":"command"') > 0) {
