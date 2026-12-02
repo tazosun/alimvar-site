@@ -1,0 +1,24 @@
+{
+  "surum": 2026120200,
+  "donemler": [
+    { "baslangic": "2026-01-01", "ad": "Ocak–Haziran 2026", "aylik": 1.387871, "taban": 22.722793, "yanOdeme": 0.440141 },
+    { "baslangic": "2026-07-01", "ad": "Temmuz–Aralık 2026", "aylik": 1.575512, "taban": 25.794915, "yanOdeme": 0.499649 }
+  ],
+  "gvYil": 2026,
+  "gvDilimleri": [
+    { "sinir": 190000, "oran": 0.15 },
+    { "sinir": 400000, "oran": 0.2 },
+    { "sinir": 1500000, "oran": 0.27 },
+    { "sinir": 5300000, "oran": 0.35 },
+    { "sinir": null, "oran": 0.4 }
+  ],
+  "topluSozlesme": { "2026-2": 0.07, "2027-1": 0.05, "2027-2": 0.04 },
+  "zam": {
+    "hedef": "Ocak 2027",
+    "oncekiAd": "Temmuz–Aralık 2026",
+    "oncekiDonem": "2026-2",
+    "yeniDonem": "2027-1",
+    "enflasyonVarsayilan": 10,
+    "kesinZam": null
+  }
+}
