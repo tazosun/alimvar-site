@@ -1,5 +1,5 @@
 {
-  "surum": 2026120200,
+  "surum": 2026120600,
   "donemler": [
     { "baslangic": "2026-01-01", "ad": "Ocak–Haziran 2026", "aylik": 1.387871, "taban": 22.722793, "yanOdeme": 0.440141 },
     { "baslangic": "2026-07-01", "ad": "Temmuz–Aralık 2026", "aylik": 1.575512, "taban": 25.794915, "yanOdeme": 0.499649 }
@@ -20,5 +20,14 @@
     "yeniDonem": "2027-1",
     "enflasyonVarsayilan": 10,
     "kesinZam": null
+  },
+  "emeklilik": {
+    "bagkurTamGun": 9000,
+    "asgariUcretBrut": 33030,
+    "oranGenel": 0.45,
+    "oranDogum": 0.32,
+    "pekUstKat": 9,
+    "enDusukAylik": 23552,
+    "kaynakTarih": "2026-12-05"
   }
 }
